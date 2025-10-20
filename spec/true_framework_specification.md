@@ -81,7 +81,9 @@ Can users run or fine-tune the model locally?
 
 ---
 
-## Implementation Notes
+## Implementation/Demo
+A working implementation and demo of the TRUE framework is available at: https://csheargm.github.io/true_framework/
+
 - Use heuristics (e.g. LICENSE file, `.bin` weights, `train.py`) for automation.
 - Partial credit is allowed where information is incomplete but indicative.
 - Intended for **foundation LLMs**, not tools or wrappers.

@@ -1,8 +1,8 @@
-# TRUE Framework Specification
+# TRUE Framework
 
 **Transparent, Reproducible, Understandable, Executable** - A scorecard framework for evaluating the openness and reproducibility of open-source Large Language Models.
 
-[![Implementation](https://img.shields.io/badge/Implementation-true__framework-blue)](https://github.com/csheargm/true_framework)
+[![Implementation/Demo](https://img.shields.io/badge/Implementation%2FDemo-blue)](https://csheargm.github.io/true_framework/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## Overview
@@ -22,7 +22,7 @@ As the LLM ecosystem grows, "open source" means different things to different pr
 
 - **Standardized evaluation** for comparing models
 - **Transparency** for researchers and developers
-- **Accountability** for model creators
+- **Clarity** for model creators
 - **Guidance** for grant assessments and research funding
 
 ## How TRUE Fills the Gap
@@ -168,7 +168,9 @@ We welcome contributions to improve the TRUE Framework specification. Please see
 - Report ambiguities or edge cases
 - Suggest new subcomponents or dimensions
 
-## Implementation
+## Implementation/Demo
+
+A working implementation and demo of the TRUE framework is available at: https://csheargm.github.io/true_framework/
 
 The reference implementation of this specification is maintained in the [true_framework repository](https://github.com/csheargm/true_framework), which includes:
 
